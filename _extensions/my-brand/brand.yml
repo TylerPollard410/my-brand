@@ -47,7 +47,7 @@ color:
     tp-green: "#6fff00"
     tp-green-dark: "#5CD503" #"#227A00"
     tp-orange: "#FF7A1A"
-    tp-orange-dark: "#D46824" #"#A94E10"
+    tp-orange-dark: "#A05017" # was #D46824; tp-orange 40% toward tp-black for 4.5:1+ code text on light backgrounds
     tp-yellow: "#FFC857"
     tp-yellow-dark: "#CD9B02" #'#8A5A00'
     default: tp-cyan

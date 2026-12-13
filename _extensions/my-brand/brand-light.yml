@@ -46,7 +46,7 @@ color:
     tp-green: "#6fff00"
     tp-green-dark: "#5CD503"
     tp-orange: "#FF7A1A"
-    tp-orange-dark: "#D46824"
+    tp-orange-dark: "#A05017" # was #D46824; tp-orange 40% toward tp-black for 4.5:1+ code text on light backgrounds
     tp-yellow: "#FFC857"
     tp-yellow-dark: "#CD9B02"
     default: tp-cyan
@@ -118,6 +118,8 @@ defaults:
       enable-gradients: yes
       enable-shadows: yes
       navbar-bg: $brand-purple
+      body-secondary-bg: mix($brand-tp-purple, $brand-tp-white, 10%)
+      body-tertiary-bg: mix($brand-tp-purple, $brand-tp-white, 5%)
       min-contrast-ratio: 1.5
     rules: |
       /* Global navbar logo sizing (applies to Quarto + bslib Bootstrap navbars) */
