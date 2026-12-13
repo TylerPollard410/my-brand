@@ -47,9 +47,9 @@ color:
     tp-green: "#6fff00"
     tp-green-dark: "#5CD503" #"#227A00"
     tp-orange: "#FF7A1A"
-    tp-orange-dark: "#A05017" # was #D46824; tp-orange 40% toward tp-black for 4.5:1+ code text on light backgrounds
+    tp-orange-dark: "#D46824" #"#A94E10"
     tp-yellow: "#FFC857"
-    tp-yellow-dark: "#CD9B02" #'#8A5A00'
+    tp-yellow-dark: "#E1B258" #'#8A5A00'
     default: tp-cyan
     blue: tp-cyan #"#0d6efd"
     indigo: "#6610f2"
@@ -62,15 +62,15 @@ color:
     teal: tp-teal
     cyan: tp-cyan
     white: tp-white # "#fff"
-    # gray-100: "#f8f9fa"
-    # gray-200: "#e9ecef"
-    # gray-300: "#dee2e6"
-    # gray-400: "#ced4da"
-    # gray-500: "#adb5bd"
-    # gray-600: "#6c757d"
-    # gray-700: "#495057"
-    # gray-800: "#343a40"
-    # gray-900: "#212529"
+    gray-100: "#DCDCDC"
+    gray-200: "#C5C5C5"
+    gray-300: "#AFAFAF"
+    gray-400: "#989898"
+    gray-500: "#828282"
+    gray-600: "#6C6C6C"
+    gray-700: "#555555"
+    gray-800: "#3F3F3F"
+    gray-900: "#282828"
     black: tp-black #"#000"
   background:
     # white
@@ -147,17 +147,17 @@ typography:
       # orange
       light: tp-orange-dark
       dark: orange
-    # background-color:
-    #   light: gray-200
-    #   dark: gray-900
+    background-color:
+      light: gray-200
+      dark: gray-900
   monospace-block:
     color:
       # orange
       light: tp-orange-dark
       dark: orange
-    # background-color:
-    #   light: gray-200
-    #   dark: gray-900
+    background-color:
+      light: gray-200
+      dark: gray-900
     line-height: 1.4
   link:
     weight: 600
@@ -174,7 +174,7 @@ defaults:
       enable-gradients: true
       enable-shadows: true
       navbar-bg: $brand-purple
-      min-contrast-ratio: 1.5
+      #min-contrast-ratio: 1.5
 
       # primary-text-emphasis-dark: tint-color($primary, 40%)
       # secondary-text-emphasis-dark: tint-color($secondary, 40%)

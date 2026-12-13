@@ -46,9 +46,9 @@ color:
     tp-green: "#6fff00"
     tp-green-dark: "#5CD503"
     tp-orange: "#FF7A1A"
-    tp-orange-dark: "#A05017" # was #D46824; tp-orange 40% toward tp-black for 4.5:1+ code text on light backgrounds
+    tp-orange-dark: "#D46824"
     tp-yellow: "#FFC857"
-    tp-yellow-dark: "#CD9B02"
+    tp-yellow-dark: "#BD7F00"
     default: tp-cyan
     blue: tp-cyan
     indigo: "#6610f2"
@@ -61,6 +61,15 @@ color:
     teal: tp-teal
     cyan: tp-cyan
     white: tp-white
+    gray-100: "#DCDCDC"
+    gray-200: "#C5C5C5"
+    gray-300: "#AFAFAF"
+    gray-400: "#989898"
+    gray-500: "#828282"
+    gray-600: "#6C6C6C"
+    gray-700: "#555555"
+    gray-800: "#3F3F3F"
+    gray-900: "#282828"
     black: tp-black
   background: black
   foreground: white
@@ -104,8 +113,10 @@ typography:
   monospace-inline:
     weight: 400
     color: orange
+    background-color: gray-900
   monospace-block:
     color: orange
+    background-color: gray-800
     line-height: 1.4
   link:
     weight: 600
@@ -118,9 +129,7 @@ defaults:
       enable-gradients: yes
       enable-shadows: yes
       navbar-bg: $brand-purple
-      body-secondary-bg: mix($brand-tp-purple, $brand-tp-black, 12%)
-      body-tertiary-bg: mix($brand-tp-purple, $brand-tp-black, 6%)
-      min-contrast-ratio: 1.5
+      # min-contrast-ratio: 1.5
     rules: |
       /* Global navbar logo sizing (applies to Quarto + bslib Bootstrap navbars) */
       .navbar-brand .navbar-logo,
